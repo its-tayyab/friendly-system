@@ -1,181 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="1420" viewBox="0 0 1200 1420"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Tayyab — Full-Stack Developer</title>
+  <desc id="desc">Premium dark navy, cyan and emerald GitHub profile for its-tayyab.</desc>
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1580" viewBox="0 0 1200 1580">
-<defs>
-  <linearGradient id="bg" x2="1" y2="1">
-    <stop stop-color="#080D18"/>
-    <stop offset=".55" stop-color="#101C2D"/>
-    <stop offset="1" stop-color="#073B3B"/>
-  </linearGradient>
-  <linearGradient id="cyan" x2="1">
-    <stop stop-color="#22D3EE"/>
-    <stop offset="1" stop-color="#34D399"/>
-  </linearGradient>
-  <linearGradient id="hero" x2="1" y2="1">
-    <stop stop-color="#101B30"/>
-    <stop offset=".6" stop-color="#102F40"/>
-    <stop offset="1" stop-color="#075B50"/>
-  </linearGradient>
-  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1.5" fill="#22D3EE" opacity=".25"/>
-  </pattern>
-  <style>
-    .white{fill:#F1F5F9;font-family:Arial,sans-serif}
-    .muted{fill:#94A3B8;font-family:Arial,sans-serif}
-    .cyan{fill:#22D3EE;font-family:Arial,sans-serif}
-    .green{fill:#34D399;font-family:Arial,sans-serif}
-    .mono{font-family:monospace}
-    .heading{font-size:25px;font-weight:bold}
-    .small{font-size:16px}
-    .card{fill:#101B2A;stroke:#26394D;stroke-width:1.5}
-  </style>
-</defs>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070D18"/>
+      <stop offset=".55" stop-color="#0C1B2B"/>
+      <stop offset="1" stop-color="#063B38"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101F35"/>
+      <stop offset=".6" stop-color="#12374A"/>
+      <stop offset="1" stop-color="#075B50"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.35" fill="#22D3EE" opacity=".24"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap');
 
-<!-- BACKGROUND -->
-<rect width="1200" height="1580" rx="25" fill="url(#bg)"/>
-<rect width="1200" height="1580" fill="url(#dots)"/>
+      text { text-rendering: geometricPrecision; }
+      .sans { font-family:'Space Grotesk',Arial,sans-serif; }
+      .script { font-family:'Caveat','Brush Script MT',cursive; }
+      .mono { font-family:'JetBrains Mono',monospace; }
+      .white { fill:#F3F7FC; }
+      .muted { fill:#9AADC0; }
+      .cyan { fill:#22D3EE; }
+      .green { fill:#34D399; }
+      .eyebrow { font-size:14px; letter-spacing:4px; }
+      .section { font-size:23px; font-weight:700; letter-spacing:.4px; }
+      .panel { fill:#0E1B2A; stroke:#263E52; stroke-width:1.4; }
+      .skill { cursor:pointer; transition:transform .25s ease, filter .25s ease; }
+      .skill rect { fill:#122B3D; stroke:#24566A; stroke-width:1.2; transition:fill .25s ease,stroke .25s ease; }
+      .skill:hover { transform:translateY(-5px); filter:url(#softGlow); }
+      .skill:hover rect { fill:#164456; stroke:#34D399; }
+      .project { transition:transform .25s ease,filter .25s ease; cursor:pointer; }
+      .project:hover { transform:translateY(-4px); filter:url(#softGlow); }
+      .project:hover .project-bg { stroke:#34D399; }
+      .pulse { animation:pulse 3s ease-in-out infinite; transform-origin:center; }
+      .shimmer { animation:shimmer 5s ease-in-out infinite; }
+      @keyframes pulse { 0%,100%{opacity:.55} 50%{opacity:1} }
+      @keyframes shimmer { 0%,100%{opacity:.15} 50%{opacity:.55} }
+    </style>
+  </defs>
 
-<!-- TOP BAR -->
-<rect x="0" y="0" width="1200" height="75" fill="#080D18"/>
-<circle cx="48" cy="37" r="9" fill="#34D399"/>
-<text x="75" y="45" class="white mono" font-size="20">its-tayyab</text>
-<text x="1150" y="44" text-anchor="end" class="muted mono" font-size="15">DEVELOPER PORTFOLIO / 2026</text>
-<path d="M0 75 H1200" stroke="#26394D"/>
+  <rect width="1200" height="1420" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="1420" rx="28" fill="url(#grid)"/>
+  <circle cx="1080" cy="150" r="210" fill="#11C5B5" opacity=".055"/>
+  <circle cx="1080" cy="150" r="145" fill="none" stroke="#22D3EE" opacity=".13"/>
+  <path d="M0 90 H190 L225 55 H420 M1200 280 H1080 L1045 315 H950"
+        fill="none" stroke="#22D3EE" stroke-width="2" opacity=".5"/>
 
-<!-- LEFT SIDEBAR -->
-<rect x="30" y="100" width="340" height="1440" rx="20" class="card"/>
+  <!-- top identity strip -->
+  <rect x="28" y="25" width="1144" height="58" rx="15" fill="#080F1B" stroke="#20394C"/>
+  <circle cx="57" cy="54" r="7" fill="#34D399" class="pulse"/>
+  <text x="80" y="61" class="mono white" font-size="17">its-tayyab</text>
+  <text x="1140" y="60" text-anchor="end" class="mono muted" font-size="13">DEVELOPER PORTFOLIO  /  PAKISTAN</text>
 
-<circle cx="200" cy="235" r="105" fill="#102F40" stroke="url(#cyan)" stroke-width="4"/>
-<circle cx="200" cy="235" r="88" fill="#0A1827"/>
-<text x="200" y="250" text-anchor="middle" class="cyan" font-size="64" font-weight="bold">T</text>
+  <!-- left profile card -->
+  <rect x="30" y="108" width="330" height="1275" rx="23" class="panel"/>
+  <circle cx="195" cy="255" r="105" fill="#091523" stroke="url(#glow)" stroke-width="4"/>
+  <circle cx="195" cy="255" r="91" fill="#102A3A"/>
+  <text x="195" y="280" text-anchor="middle" class="sans cyan" font-size="76" font-weight="700">T</text>
+  <circle cx="276" cy="333" r="15" fill="#0B2630" stroke="#34D399"/>
+  <circle cx="276" cy="333" r="5" fill="#34D399" class="pulse"/>
 
-<text x="200" y="390" text-anchor="middle" class="white" font-size="35" font-weight="bold">Tayyab</text>
-<text x="200" y="425" text-anchor="middle" class="muted mono" font-size="19">@its-tayyab</text>
+  <text x="195" y="410" text-anchor="middle" class="sans white" font-size="34" font-weight="700">Tayyab</text>
+  <text x="195" y="444" text-anchor="middle" class="mono muted" font-size="17">@its-tayyab</text>
+  <rect x="62" y="470" width="266" height="46" rx="12" fill="#103A43" stroke="#22D3EE"/>
+  <text x="195" y="499" text-anchor="middle" class="sans cyan" font-size="15" font-weight="700" letter-spacing="1">FULL-STACK DEVELOPER</text>
 
-<rect x="65" y="455" width="270" height="45" rx="9" fill="#173A40" stroke="#22D3EE"/>
-<text x="200" y="484" text-anchor="middle" class="cyan" font-size="17" font-weight="bold">FULL-STACK DEVELOPER</text>
+  <text x="63" y="570" class="sans white" font-size="20" font-weight="700">ABOUT ME</text>
+  <path d="M63 584 H327" stroke="#294254"/>
+  <text x="63" y="625" class="sans muted" font-size="16">Developer from Pakistan.</text>
+  <text x="63" y="656" class="sans muted" font-size="16">Building web &amp; mobile apps.</text>
+  <text x="63" y="687" class="sans muted" font-size="16">Learning by building projects.</text>
+  <text x="63" y="718" class="sans muted" font-size="16">Curious about how tech works.</text>
 
-<text x="65" y="555" class="white" font-size="20" font-weight="bold">ABOUT ME</text>
-<path d="M65 570 H335" stroke="#26394D"/>
-<text x="65" y="610" class="muted" font-size="17">Developer from Pakistan.</text>
-<text x="65" y="642" class="muted" font-size="17">Building web &amp; mobile apps.</text>
-<text x="65" y="674" class="muted" font-size="17">Learning through projects.</text>
-<text x="65" y="706" class="muted" font-size="17">Future engineering explorer.</text>
+  <text x="63" y="795" class="sans white" font-size="20" font-weight="700">INTERESTS</text>
+  <path d="M63 809 H327" stroke="#294254"/>
+  <g class="sans" font-size="15">
+    <rect x="63" y="833" width="264" height="42" rx="10" fill="#142C3D"/>
+    <text x="82" y="860" class="cyan mono">01</text><text x="122" y="860" class="white">Web Development</text>
+    <rect x="63" y="886" width="264" height="42" rx="10" fill="#142C3D"/>
+    <text x="82" y="913" class="cyan mono">02</text><text x="122" y="913" class="white">Mobile Development</text>
+    <rect x="63" y="939" width="264" height="42" rx="10" fill="#142C3D"/>
+    <text x="82" y="966" class="cyan mono">03</text><text x="122" y="966" class="white">Software Engineering</text>
+    <rect x="63" y="992" width="264" height="42" rx="10" fill="#142C3D"/>
+    <text x="82" y="1019" class="cyan mono">04</text><text x="122" y="1019" class="white">Hardware Engineering</text>
+  </g>
 
-<text x="65" y="780" class="white" font-size="20" font-weight="bold">SPECIAL INTERESTS</text>
-<path d="M65 795 H335" stroke="#26394D"/>
+  <text x="63" y="1105" class="sans white" font-size="20" font-weight="700">FIND ME</text>
+  <path d="M63 1119 H327" stroke="#294254"/>
+  <image x="64" y="1142" width="23" height="23" xlink:href="https://cdn.simpleicons.org/github/F3F7FC"/>
+  <text x="99" y="1161" class="mono white" font-size="13">github.com/its-tayyab</text>
+  <image x="64" y="1185" width="23" height="23" xlink:href="https://cdn.simpleicons.org/googlechrome/22D3EE"/>
+  <text x="99" y="1204" class="mono muted" font-size="13">Lahore, Pakistan</text>
 
-<rect x="65" y="820" width="270" height="42" rx="9" fill="#142B3B"/>
-<text x="82" y="847" class="cyan" font-size="16">01</text>
-<text x="120" y="847" class="white" font-size="16">Web Development</text>
+  <rect x="62" y="1270" width="266" height="72" rx="13" fill="#0D302F" stroke="#17675D"/>
+  <text x="195" y="1299" text-anchor="middle" class="script green" font-size="29">Build with curiosity</text>
+  <text x="195" y="1324" text-anchor="middle" class="mono muted" font-size="11" letter-spacing="2">LEARN  •  CREATE  •  IMPROVE</text>
 
-<rect x="65" y="875" width="270" height="42" rx="9" fill="#142B3B"/>
-<text x="82" y="902" class="cyan" font-size="16">02</text>
-<text x="120" y="902" class="white" font-size="16">Mobile Development</text>
+  <!-- hero -->
+  <rect x="390" y="108" width="780" height="390" rx="24" fill="url(#hero)" stroke="#286078" stroke-width="1.5"/>
+  <circle cx="1055" cy="205" r="115" fill="none" stroke="#22D3EE" opacity=".17"/>
+  <circle cx="1055" cy="205" r="83" fill="none" stroke="#34D399" opacity=".14"/>
+  <path d="M980 205 q75 -100 150 0 q-75 100 -150 0" fill="none" stroke="#22D3EE" opacity=".2"/>
+  <text x="440" y="169" class="mono cyan eyebrow">WELCOME TO MY DIGITAL WORLD</text>
+  <text x="438" y="255" class="script white" font-size="65">Hello, I'm</text>
+  <text x="438" y="330" class="sans white" font-size="76" font-weight="700">TAYYAB</text>
+  <path d="M445 345 Q690 375 930 345" fill="none" stroke="url(#glow)" stroke-width="4" class="shimmer"/>
+  <text x="442" y="393" class="sans green" font-size="29" font-weight="700">Full-Stack Developer</text>
+  <text x="442" y="431" class="sans white" font-size="18">Building modern web &amp; mobile experiences.</text>
+  <text x="442" y="462" class="sans muted" font-size="17">Exploring <tspan class="cyan">Software + Hardware</tspan> Engineering.</text>
+  <rect x="930" y="425" width="190" height="38" rx="19" fill="#08252B" stroke="#22D3EE"/>
+  <text x="1025" y="450" text-anchor="middle" class="mono cyan" font-size="12">PAKISTAN • UTC+5</text>
 
-<rect x="65" y="930" width="270" height="42" rx="9" fill="#142B3B"/>
-<text x="82" y="957" class="cyan" font-size="16">03</text>
-<text x="120" y="957" class="white" font-size="16">Software Engineering</text>
+  <!-- skills heading -->
+  <text x="395" y="558" class="sans white section">TECHNOLOGY STACK</text>
+  <text x="1165" y="558" text-anchor="end" class="mono muted" font-size="12">MY TOOLKIT</text>
 
-<rect x="65" y="985" width="270" height="42" rx="9" fill="#142B3B"/>
-<text x="82" y="1012" class="cyan" font-size="16">04</text>
-<text x="120" y="1012" class="white" font-size="16">Hardware Engineering</text>
+  <!-- frontend panel -->
+  <rect x="390" y="580" width="780" height="255" rx="20" class="panel"/>
+  <text x="425" y="622" class="sans cyan" font-size="17" font-weight="700">FRONTEND</text>
 
-<text x="65" y="1100" class="white" font-size="20" font-weight="bold">LOCATION</text>
-<path d="M65 1115 H335" stroke="#26394D"/>
-<text x="65" y="1155" class="muted" font-size="18">Pakistan</text>
+  <g class="skill">
+    <rect x="420" y="646" width="220" height="70" rx="13"/>
+    <image x="440" y="666" width="30" height="30" xlink:href="https://cdn.simpleicons.org/html5/E34F26"/>
+    <text x="485" y="686" class="sans white" font-size="17">HTML5</text>
+  </g>
+  <g class="skill">
+    <rect x="655" y="646" width="220" height="70" rx="13"/>
+    <image x="675" y="666" width="30" height="30" xlink:href="https://cdn.simpleicons.org/css3/1572B6"/>
+    <text x="720" y="686" class="sans white" font-size="17">CSS3</text>
+  </g>
+  <g class="skill">
+    <rect x="890" y="646" width="250" height="70" rx="13"/>
+    <image x="910" y="666" width="30" height="30" xlink:href="https://cdn.simpleicons.org/tailwindcss/06B6D4"/>
+    <text x="955" y="686" class="sans white" font-size="17">Tailwind CSS</text>
+  </g>
 
-<text x="65" y="1230" class="white" font-size="20" font-weight="bold">GITHUB</text>
-<path d="M65 1245 H335" stroke="#26394D"/>
-<text x="65" y="1285" class="cyan mono" font-size="16">github.com/its-tayyab</text>
+  <g class="skill">
+    <rect x="420" y="735" width="220" height="70" rx="13"/>
+    <image x="440" y="755" width="30" height="30" xlink:href="https://cdn.simpleicons.org/react/61DAFB"/>
+    <text x="485" y="775" class="sans white" font-size="17">React.js</text>
+  </g>
+  <g class="skill">
+    <rect x="655" y="735" width="220" height="70" rx="13"/>
+    <image x="675" y="755" width="30" height="30" xlink:href="https://cdn.simpleicons.org/nextdotjs/F3F7FC"/>
+    <text x="720" y="775" class="sans white" font-size="17">Next.js</text>
+  </g>
+  <g class="skill">
+    <rect x="890" y="735" width="250" height="70" rx="13"/>
+    <image x="910" y="755" width="30" height="30" xlink:href="https://cdn.simpleicons.org/typescript/3178C6"/>
+    <text x="955" y="775" class="sans white" font-size="17">Modern UI</text>
+  </g>
 
-<rect x="65" y="1360" width="270" height="75" rx="12" fill="#102E32" stroke="#17675C"/>
-<text x="200" y="1390" text-anchor="middle" class="green" font-size="16">BUILD • LEARN</text>
-<text x="200" y="1418" text-anchor="middle" class="white" font-size="16">INNOVATE</text>
+  <!-- backend and mobile -->
+  <rect x="390" y="860" width="780" height="245" rx="20" class="panel"/>
+  <text x="425" y="902" class="sans green" font-size="17" font-weight="700">BACKEND &amp; MOBILE</text>
 
-<!-- MAIN HERO -->
-<rect x="400" y="100" width="770" height="440" rx="22" fill="url(#hero)" stroke="#28566A"/>
-<circle cx="1060" cy="200" r="120" fill="#22D3EE" opacity=".05"/>
-<circle cx="1060" cy="200" r="85" fill="none" stroke="#22D3EE" opacity=".2"/>
-<text x="450" y="160" class="cyan mono" font-size="17" letter-spacing="4">WELCOME TO MY DIGITAL WORLD</text>
+  <g class="skill">
+    <rect x="420" y="925" width="220" height="70" rx="13"/>
+    <image x="440" y="945" width="30" height="30" xlink:href="https://cdn.simpleicons.org/nodedotjs/5FA04E"/>
+    <text x="485" y="965" class="sans white" font-size="17">Node.js</text>
+  </g>
+  <g class="skill">
+    <rect x="655" y="925" width="220" height="70" rx="13"/>
+    <image x="675" y="945" width="30" height="30" xlink:href="https://cdn.simpleicons.org/express/F3F7FC"/>
+    <text x="720" y="965" class="sans white" font-size="17">Express.js</text>
+  </g>
+  <g class="skill">
+    <rect x="890" y="925" width="250" height="70" rx="13"/>
+    <image x="910" y="945" width="30" height="30" xlink:href="https://cdn.simpleicons.org/mongodb/47A248"/>
+    <text x="955" y="965" class="sans white" font-size="17">MongoDB</text>
+  </g>
+  <g class="skill">
+    <rect x="420" y="1010" width="340" height="70" rx="13"/>
+    <image x="440" y="1030" width="30" height="30" xlink:href="https://cdn.simpleicons.org/react/61DAFB"/>
+    <text x="485" y="1050" class="sans white" font-size="17">React Native</text>
+  </g>
+  <g class="skill">
+    <rect x="775" y="1010" width="365" height="70" rx="13"/>
+    <image x="795" y="1030" width="30" height="30" xlink:href="https://cdn.simpleicons.org/expo/F3F7FC"/>
+    <text x="840" y="1050" class="sans white" font-size="17">Expo</text>
+  </g>
 
-<text x="450" y="255" class="white" font-size="82" font-weight="bold">TAYYAB</text>
-<text x="450" y="310" class="green" font-size="33" font-weight="bold">Full-Stack Developer</text>
+  <!-- goals -->
+  <rect x="390" y="1130" width="780" height="205" rx="20" fill="#0E292E" stroke="#17675D"/>
+  <text x="430" y="1177" class="script green" font-size="38">The bigger vision</text>
+  <text x="430" y="1218" class="sans white" font-size="19">Software Engineering</text>
+  <text x="430" y="1250" class="sans white" font-size="19">Hardware Engineering</text>
+  <text x="430" y="1290" class="sans muted" font-size="15">Learning the foundations to create useful technology.</text>
+  <g transform="translate(930 1180)">
+    <circle cx="75" cy="55" r="55" fill="#0A202B" stroke="#22D3EE" opacity=".9"/>
+    <path d="M45 55 H105 M75 25 V85 M54 34 L96 76 M96 34 L54 76"
+          stroke="#34D399" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+    <circle cx="75" cy="55" r="12" fill="#22D3EE" class="pulse"/>
+  </g>
 
-<text x="450" y="365" class="white" font-size="20">Building modern web &amp; mobile experiences.</text>
-<text x="450" y="400" class="muted" font-size="18">Exploring technology beyond the screen.</text>
-
-<rect x="450" y="435" width="310" height="48" rx="24" fill="#0B2732" stroke="#22D3EE"/>
-<text x="605" y="466" text-anchor="middle" class="cyan mono" font-size="16">SOFTWARE + HARDWARE</text>
-
-<text x="1105" y="495" text-anchor="end" class="muted mono" font-size="15">PAKISTAN • UTC+5</text>
-
-<!-- SKILLS -->
-<text x="405" y="600" class="white heading">TECHNOLOGY STACK</text>
-<text x="1165" y="600" text-anchor="end" class="muted mono" font-size="15">MY TOOLKIT</text>
-
-<rect x="400" y="625" width="770" height="250" rx="18" class="card"/>
-
-<text x="435" y="670" class="cyan" font-size="18" font-weight="bold">FRONTEND</text>
-<g class="white" font-size="17">
-  <rect x="435" y="690" width="140" height="43" rx="9" fill="#173347"/>
-  <text x="505" y="718" text-anchor="middle">HTML5</text>
-  <rect x="590" y="690" width="130" height="43" rx="9" fill="#173347"/>
-  <text x="655" y="718" text-anchor="middle">CSS3</text>
-  <rect x="735" y="690" width="180" height="43" rx="9" fill="#173347"/>
-  <text x="825" y="718" text-anchor="middle">Tailwind CSS</text>
-  <rect x="930" y="690" width="180" height="43" rx="9" fill="#173347"/>
-  <text x="1020" y="718" text-anchor="middle">React.js</text>
-
-  <rect x="435" y="750" width="140" height="43" rx="9" fill="#173347"/>
-  <text x="505" y="778" text-anchor="middle">Next.js</text>
-</g>
-
-<text x="435" y="830" class="green" font-size="18" font-weight="bold">BACKEND &amp; MOBILE</text>
-<g class="white" font-size="17">
-  <rect x="435" y="845" width="130" height="0" fill="none"/>
-</g>
-
-<!-- SECOND SKILL PANEL -->
-<rect x="400" y="900" width="770" height="145" rx="18" class="card"/>
-<g class="white" font-size="17">
-  <rect x="430" y="930" width="145" height="43" rx="9" fill="#12423E"/>
-  <text x="502" y="958" text-anchor="middle">Node.js</text>
-  <rect x="590" y="930" width="155" height="43" rx="9" fill="#12423E"/>
-  <text x="667" y="958" text-anchor="middle">Express.js</text>
-  <rect x="760" y="930" width="145" height="43" rx="9" fill="#12423E"/>
-  <text x="832" y="958" text-anchor="middle">MongoDB</text>
-  <rect x="920" y="930" width="210" height="43" rx="9" fill="#12423E"/>
-  <text x="1025" y="958" text-anchor="middle">React Native</text>
-  <rect x="430" y="985" width="120" height="43" rx="9" fill="#12423E"/>
-  <text x="490" y="1013" text-anchor="middle">Expo</text>
-</g>
-
-<!-- PROJECTS -->
-<text x="405" y="1100" class="white heading">FEATURED WORK</text>
-<text x="1165" y="1100" text-anchor="end" class="muted mono" font-size="15">PROJECT JOURNEY</text>
-
-<rect x="400" y="1125" width="370" height="175" rx="16" class="card"/>
-<circle cx="445" cy="1170" r="18" fill="#0E7490"/>
-<text x="445" y="1177" text-anchor="middle" class="white" font-size="19">&lt;/&gt;</text>
-<text x="480" y="1177" class="white" font-size="22" font-weight="bold">friendly-system</text>
-<text x="430" y="1220" class="muted" font-size="16">Public GitHub repository</text>
-<text x="430" y="1255" class="cyan mono" font-size="15">github.com/its-tayyab</text>
-
-<rect x="795" y="1125" width="375" height="175" rx="16" class="card"/>
-<circle cx="840" cy="1170" r="18" fill="#047857"/>
-<text x="840" y="1177" text-anchor="middle" class="white" font-size="19">+</text>
-<text x="875" y="1177" class="white" font-size="22" font-weight="bold">More projects</text>
-<text x="825" y="1220" class="muted" font-size="16">New ideas in development.</text>
-<text x="825" y="1255" class="green mono" font-size="15">Always building &amp; learning</text>
-
-<!-- FUTURE GOALS -->
-<rect x="400" y="1330" width="770" height="165" rx="18" fill="#102C31" stroke="#1D7665"/>
-<text x="435" y="1375" class="green heading">FUTURE VISION</text>
-<text x="435" y="1415" class="white" font-size="19">Explore Software Engineering</text>
-<text x="435" y="1450" class="white" font-size="19">Explore Hardware Engineering</text>
-<text x="435" y="1480" class="muted" font-size="15">Turning ideas into useful technology.</text>
-
-<!-- FOOTER -->
-<path d="M30 1550 H1170" stroke="#26394D"/>
-<text x="600" y="1570" text-anchor="middle" class="muted mono" font-size="13">DESIGNED FOR TAYYAB • BUILD • LEARN • INNOVATE</text>
+  <path d="M30 1390 H1170" stroke="#294254"/>
+  <text x="600" y="1410" text-anchor="middle" class="mono muted" font-size="11" letter-spacing="3">BUILD • LEARN • INNOVATE</text>
 </svg>
